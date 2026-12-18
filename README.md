@@ -5,6 +5,7 @@ Search and integrate TikTok mobile video and social data with Bodapi’s REST AP
 - Product: [TikTok Mobile Video & Social Data API](https://bodapi.com/apis/tiktok-mobile-video-api)
 - Plans: [Current plans and pricing](https://bodapi.com/apis/tiktok-mobile-video-api/plans)
 - Endpoint guides: [Documentation index](docu/README.md)
+- Code samples: [Python, Java, and PHP API examples](examples/README.md)
 - Contact: [Bodapi](https://bodapi.com/contact)
 
 ## What it covers
@@ -60,6 +61,7 @@ TikTok is a trademark of its respective owner. This repository describes a third
 - 产品页：[TikTok Mobile Video & Social Data API](https://bodapi.com/apis/tiktok-mobile-video-api)
 - 计划与价格：[查看官方计划](https://bodapi.com/apis/tiktok-mobile-video-api/plans)
 - 端点指南：[双语文档索引](docu/README.md)
+- 调用示例：[Python、Java 和 PHP API 示例](examples/README.md)
 - 联系方式：[联系 Bodapi](https://bodapi.com/contact)
 
 ## 适用场景
